@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <title>guards</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="">
+    <link rel="stylesheet" href="css/style.min.css">
+  </head>
+  <body>
+    <div class="visually-hidden"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><symbol id="prev" viewBox="0 0 28 22"><g fill="none">
+<path d="M10.5413 21.1439L11.8669 19.8183L3.98629 11.9377H27.6025V10.0627H3.98629L11.8669 2.18207L10.5413 0.856445L0.397537 11.0002L10.5413 21.1439Z" fill="white"/>
+</g></symbol><symbol id="why" viewBox="0 0 37 37"><g fill="none">
+<path d="M23.502 9.65723L32.1348 4.59082L37 13.1562L28.3555 18.2285L36.7246 23.1406L31.8604 31.7061L23.502 26.7998V36.9404H13.7725V26.7881L5.13965 31.8555L0.274414 23.29L8.89648 18.2285L0 13.0068L4.86523 4.44141L13.7725 9.66895V0H23.502V9.65723Z" fill="#F57B15"/>
+</g></symbol><symbol id="xs" viewBox="0 0 6 12"><g fill="none">
+<path d="M5.90625 0.578125L1.65625 12H0.148438L4.40625 0.578125H5.90625Z" fill="#808080"/>
+</g></symbol></svg>
+    </div>
+    <div class="wrapper">
+      <main>
+        <section class="prot-intro"> 
+          <div class="container"> 
+            <div class="prot-intro__wrapper"> 
+              <div class="prot-intro__image"> <img src="img/content/orto-intro.png" alt="протезирование"></div>
+              <div class="prot-intro__info"> 
+                <h1 class="prot-intro__title">Отбеливание зубов<span>от 2 500 руб</span></h1>
+                <ul class="prot-intro__list"> 
+                  <li class="prot-intro__item"> 
+                    <p class="prot-intro__item-text">Гарантия на все виды работ</p>
+                  </li>
+                  <li class="prot-intro__item"> 
+                    <p class="prot-intro__item-text">План лечения меняется только с вашего согласия</p>
+                  </li>
+                </ul>
+                <div class="prot-intro__buttons"> 
+                  <button class="prot-intro__btn" type="button">Запись на прием</button>
+                  <button class="prot-intro__btn btn--orange" type="button">Получить расчет</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="min"> 
+          <div class="min__bg"> <img src="img/content/min.svg" width="637" height="562"></div>
+          <div class="container"> 
+            <div class="min__wrapper"> 
+              <div class="min__info">
+                <h2 class="min__title">Немного об отбеливании</h2>
+                <div class="min__block-text"> 
+                  <p class="min__text">Отбеливание зубов — это современный способ вернуть улыбке естественную белизну и сияние. В отличие от поверхностного очищения, профессиональное отбеливание воздействует на внутренние пигменты эмали, удаляя даже стойкие окрашивания от кофе, чая, вина или сигарет.</p>
+                </div>
+                <div class="min__image"> <img src="img/content/orto-min.png" alt="хирургия" width="900" height="400"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="why"> 
+          <div class="container"> 
+            <div class="why__wrapper"> 
+              <h2 class="why__title">Почему так важно отбеливать зубы</h2>
+              <ul class="why__list"> 
+                <li class="why__item"> 
+                  <div class="why__item-block">
+                    <h3 class="why__item-title">Безопасность для эмали<svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 9.65723L32.1348 4.59082L37 13.1562L28.3555 18.2285L36.7246 23.1406L31.8604 31.7061L23.502 26.7998V36.9404H13.7725V26.7881L5.13965 31.8555L0.274414 23.29L8.89648 18.2285L0 13.0068L4.86523 4.44141L13.7725 9.66895V0H23.502V9.65723Z" fill="#F57B15"/>
+</svg>
+                    </h3>
+                    <p class="why__text">Домашние методы (сода, перекись) могут повредить эмаль, а профессиональные системы действуют бережно под контролем стоматолога.</p>
+                  </div>
+                  <div class="why__item-block">
+                    <h3 class="why__item-title">Долговременный результат<svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 9.65723L32.1348 4.59082L37 13.1562L28.3555 18.2285L36.7246 23.1406L31.8604 31.7061L23.502 26.7998V36.9404H13.7725V26.7881L5.13965 31.8555L0.274414 23.29L8.89648 18.2285L0 13.0068L4.86523 4.44141L13.7725 9.66895V0H23.502V9.65723Z" fill="#F57B15"/>
+</svg>
+                    </h3>
+                    <p class="why__text">Эффект от кабинетного отбеливания сохраняется до 2-3 лет, в отличие от временного осветления пастами.</p>
+                  </div>
+                </li>
+                <li class="why__item"> 
+                  <div class="why__item-block">
+                    <h3 class="why__item-title">Индивидуальный подход<svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 9.65723L32.1348 4.59082L37 13.1562L28.3555 18.2285L36.7246 23.1406L31.8604 31.7061L23.502 26.7998V36.9404H13.7725V26.7881L5.13965 31.8555L0.274414 23.29L8.89648 18.2285L0 13.0068L4.86523 4.44141L13.7725 9.66895V0H23.502V9.65723Z" fill="#F57B15"/>
+</svg>
+                    </h3>
+                    <p class="why__text">Врач подберет оптимальную систему (ZOOM, лазерное, фотоотбеливание) с учетом особенностей ваших зубов.</p>
+                  </div>
+                  <div class="why__item-block">
+                    <h3 class="why__item-title">Комплексный эффект<svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.502 9.65723L32.1348 4.59082L37 13.1562L28.3555 18.2285L36.7246 23.1406L31.8604 31.7061L23.502 26.7998V36.9404H13.7725V26.7881L5.13965 31.8555L0.274414 23.29L8.89648 18.2285L0 13.0068L4.86523 4.44141L13.7725 9.66895V0H23.502V9.65723Z" fill="#F57B15"/>
+</svg>
+                    </h3>
+                    <p class="why__text">Помимо осветления, процедура включает реминерализацию для укрепления эмали.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="when"> 
+          <div class="container"> 
+            <div class="when__wrapper"> 
+              <h2 class="when__title">Как понять что пора идти к врачу</h2>
+              <ul class="when__list"> 
+                <li class="when__item"> 
+                  <p class="when__text">Зубы изменили цвет</p>
+                </li>
+                <li class="when__item"> 
+                  <p class="when__text">Предстоит важное событие</p>
+                </li>
+                <li class="when__item"> 
+                  <p class="when__text">Появился дискомфорт</p>
+                </li>
+              </ul>
+              <ul class="when__list-price"> 
+                <li class="when__item-price"> 
+                  <p class="when__text-price">Отбеливание зубов системой дневного отбеливания</p><span>от 28 950 руб</span>
+                </li>
+                <li class="when__item-price"> 
+                  <p class="when__text-price">Отбеливание зубов системой ZOOM 4</p><span>от 41 000 руб</span>
+                </li>
+                <li class="when__item-price"> 
+                  <p class="when__text-price">Каппа для индивидуального отбеливания на две челюсти</p><span>от 20 250 руб</span>
+                </li>
+              </ul>
+              <button class="when__btn btn--orange" type="button">Посмотреть все цены</button>
+            </div>
+          </div>
+        </section>
+        <section class="orto-our"> 
+          <div class="container"> 
+            <div class="orto-our__wrapper">
+              <h2 class="orto-our__title">У нас не боятся лечить зубы <span><br> и вот почему:</span></h2>
+              <ul class="orto-our__list"> 
+                <li class="orto-our__item"> 
+                  <div class="orto-our__icon"> <img src="img/content/orto-our.png" alt="Почему мы"></div>
+                  <p class="orto-our__name">Современные <br>технологии</p>
+                  <p class="orto-our__text">Новейшее оборудование и материалы для надежного лечения</p>
+                </li>
+                <li class="orto-our__item"> 
+                  <div class="orto-our__icon"> <img src="img/content/orto-our.png" alt="Почему мы"></div>
+                  <p class="orto-our__name">Опытные врачи</p>
+                  <p class="orto-our__text">Индивидуальный подход и экспертный уровень специалистов</p>
+                </li>
+                <li class="orto-our__item"> 
+                  <div class="orto-our__icon"> <img src="img/content/orto-our.png" alt="Почему мы"></div>
+                  <p class="orto-our__name">Лечение без боли</p>
+                  <p class="orto-our__text">Максимальный комфорт благодаря эффективной анестезии</p>
+                </li>
+                <li class="orto-our__item"> 
+                  <div class="orto-our__icon"> <img src="img/content/orto-our.png" alt="Почему мы"></div>
+                  <p class="orto-our__name">Доступно и выгодно</p>
+                  <p class="orto-our__text">Услуги по разумным ценам с гарантией</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="how"> 
+          <div class="container"> 
+            <div class="how__wrapper"> 
+              <h2 class="how__title">Как проходит прием</h2>
+              <div class="how__content"> 
+                <div class="how__image"> <img src="img/content/how.png" alt="Детский прием" width="400" height="450"></div>
+                <ul class="how__list"> 
+                  <li class="how__item"> 
+                    <div class="how__info">
+                      <p class="how__text">Диагностика</p><span>Осмотр, при необходимости рентген или 3D-сканирование.</span>
+                    </div>
+                  </li>
+                  <li class="how__item"> 
+                    <div class="how__info">
+                      <p class="how__text">Обезболивание</p><span>Подбираем анестезию индивидуально (включая «заморозку» для детей).</span>
+                    </div>
+                  </li>
+                  <li class="how__item"> 
+                    <div class="how__info">
+                      <p class="how__text">Устранение проблемы</p><span>Лечим кариес, пульпит, периодонтит, восстанавливаем форму зуба.</span>
+                    </div>
+                  </li>
+                  <li class="how__item"> 
+                    <div class="how__info">
+                      <p class="how__text">Рекомендации</p><span>Даем советы по уходу, чтобы сохранить результат надолго.</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="result"> 
+          <div class="container"> 
+            <div class="result__wrapper"> 
+              <h2 class="result__title">Вас ждут результаты, <span class="result__subtitle">КАК У НИХ:</span></h2>
+              <div class="result__spans"> <span>До</span><span>После </span></div>
+              <ul class="result__list"> 
+                <li class="result__item"> 
+                  <div class="result__image"> <img src="img/content/result.png" alt="Результат лечения зубов" width="653" height="400"></div>
+                </li>
+                <li class="result__item"> 
+                  <div class="result__image"> <img src="img/content/result.png" alt="Результат лечения зубов" width="653" height="400"></div>
+                </li>
+                <li class="result__item"> 
+                  <div class="result__image"> <img src="img/content/result.png" alt="Результат лечения зубов" width="653" height="400"></div>
+                </li>
+                <li class="result__item"> 
+                  <div class="result__image"> <img src="img/content/result.png" alt="Результат лечения зубов" width="653" height="400"></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="rew"> 
+          <div class="container"> 
+            <div class="rew__wrapper"> 
+              <div class="rew__top">
+                <h2 class="rew__title">Что говорят клиенты о наших врачах</h2>
+                <div class="rew__buttons"> 
+                  <button class="swiper-button-next rew-next" type="button"><svg width="28" height="22" viewBox="0 0 28 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.5413 21.1439L11.8669 19.8183L3.98629 11.9377H27.6025V10.0627H3.98629L11.8669 2.18207L10.5413 0.856445L0.397537 11.0002L10.5413 21.1439Z" fill="white"/>
+</svg>
+                  </button>
+                  <button class="swiper-button-prev rew-prev" type="button"><svg width="28" height="22" viewBox="0 0 28 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.5413 21.1439L11.8669 19.8183L3.98629 11.9377H27.6025V10.0627H3.98629L11.8669 2.18207L10.5413 0.856445L0.397537 11.0002L10.5413 21.1439Z" fill="white"/>
+</svg>
+                  </button>
+                </div>
+              </div>
+              <div class="rew__slider swiper" data-slider="info">
+                <div class="rew__box swiper-wrapper">
+                  <div class="rew__slide swiper-slide"> 
+                    <p class="rew__text">Понравилось доброжелательные отношение, мягкий понимающий подход к малышам. Продуманность клиники и наличие игровой зоны</p><span class="rew__name">Завьялова Ева Романовна</span>
+                  </div>
+                  <div class="rew__slide swiper-slide"> 
+                    <p class="rew__text">Не с чем сравнивать. На мой взгляд хорошая стоматологическая клиника! Михаил Сергеевич детально проконсультировал по этапам лечения, что вызвало хорошее впечатление его компетенциям! Оценка 5 из 5! Спасибо!</p><span class="rew__name">Акмурзин Владимир Альфритович</span>
+                  </div>
+                  <div class="rew__slide swiper-slide"> 
+                    <p class="rew__text">Водила на прием детей, очень удобно что есть игровая комната и подарки после приема, дети рады и им думаю не страшно будет придти в следующий раз.</p><span class="rew__name">Некрасова Варвара Вадимовна</span>
+                  </div>
+                  <div class="rew__slide swiper-slide"> 
+                    <p class="rew__text">Понравилось доброжелательные отношение, мягкий понимающий подход к малышам. Продуманность клиники и наличие игровой зоны</p><span class="rew__name">Завьялова Ева Романовна</span>
+                  </div>
+                  <div class="rew__slide swiper-slide"> 
+                    <p class="rew__text">Не с чем сравнивать. На мой взгляд хорошая стоматологическая клиника! Михаил Сергеевич детально проконсультировал по этапам лечения, что вызвало хорошее впечатление его компетенциям! Оценка 5 из 5! Спасибо!</p><span class="rew__name">Акмурзин Владимир Альфритович</span>
+                  </div>
+                  <div class="rew__slide swiper-slide"> 
+                    <p class="rew__text">Водила на прием детей, очень удобно что есть игровая комната и подарки после приема, дети рады и им думаю не страшно будет придти в следующий раз.</p><span class="rew__name">Некрасова Варвара Вадимовна</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="quest"> 
+          <div class="container"> 
+            <div class="quest__wrapper"> 
+              <h2 class="quest__title">Вопросы, которые вы хотели задать в стоматологии</h2>
+              <ul class="quest__list"> 
+                <li class="quest__item"> 
+                  <p class="quest__name">Почему после отбеливания зубы иногда кажутся еще желтее?</p>
+                  <p class="quest__text">Это оптический обман! После процедуры может временно усилиться контраст между естественным оттенком зубов и белыми пломбами/коронками. Настоящий результат проявится через 2-3 дня.</p>
+                </li>
+                <li class="quest__item"> 
+                  <p class="quest__name">Можно ли отбелить зубы, если есть пломбы?</p>
+                  <p class="quest__text">Да, но важно знать: отбеливание не действует на искусственные материалы. Пломбы и коронки после процедуры могут выделяться — возможно, их придется заменить в тон новому оттенку зубов.</p>
+                </li>
+                <li class="quest__item"> 
+                  <p class="quest__name">Почему запрещают цветные напитки после отбеливания?</p>
+                  <p class="quest__text">Первые 48 часов эмаль особенно восприимчива к пигментам из-за временного увеличения пор. Даже один стакан красного вина может свести на нет весь результат.</p>
+                </li>
+                <li class="quest__item"> 
+                  <p class="quest__name">Правда ли, что частое отбеливание делает зубы прозрачными?</p>
+                  <p class="quest__text">При соблюдении рекомендованных интервалов (не чаще 1 раза в 1-2 года) — нет. Прозрачность появляется только при злоупотреблении процедурами без контроля стоматолога. </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="black"> 
+          <div class="black__bg"> <img src="img/content/black.svg" width="637" heigth="562"></div>
+          <div class="container"> 
+            <div class="black__wrapper"> 
+              <div class="black__form"> 
+                <h2 class="black__title">Записывайтесь <br>на прием уже сейчас!</h2>
+                <p class="black__text">Лечить зубы своевременно очень важно. Заполните форму, и мы запишем вас на прием в ближайшее время!</p>
+                <form method="post">
+                  <div class="black__inputs">
+                    <div class="black__inputs-inputs">
+                      <div class="custom-input">
+                        <label>
+                          <input type="text" name="name" placeholder="Имя">
+                        </label>
+                      </div>
+                      <div class="custom-input">
+                        <label>
+                          <input type="tel" name="phone" placeholder="Телефон">
+                        </label>
+                      </div>
+                    </div>
+                    <div class="black__inputs-text">
+                      <div class="custom-textarea">
+                        <label>
+                          <textarea name="question" placeholder="Что вас беспокоит"></textarea>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                  <button class="black__btn btn--orange" type="submit">Записаться на прием</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="js/vendor.min.js"></script>
+    <script src="js/main.min.js"></script>
+  </body>
+</html>
